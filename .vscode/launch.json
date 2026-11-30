@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Android development",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "cwd": "${workspaceFolder}",
+      "flutterMode": "debug"
+    },
+    {
+      "name": "Android emulator (local)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "cwd": "${workspaceFolder}",
+      "flutterMode": "debug",
+      "deviceId": "emulator-5554",
+      "preLaunchTask": "Android: start emulator"
+    },
+    {
+      "name": "Flutter: Debug all tests",
+      "request": "launch",
+      "type": "dart",
+      "program": "test",
+      "cwd": "${workspaceFolder}",
+      "runTestsOnDevice": false
+    },
+    {
+      "name": "Flutter: Debug schedule screen test",
+      "request": "launch",
+      "type": "dart",
+      "program": "test/schedule_widget_test.dart",
+      "cwd": "${workspaceFolder}",
+      "runTestsOnDevice": false
+    }
+  ]
+}

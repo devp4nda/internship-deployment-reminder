@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Android: start emulator", "type": "process", "command": "powershell.exe", "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/start-android-emulator.ps1"], "problemMatcher": [], "presentation": {"reveal": "silent", "panel": "dedicated"}},
+    {"label": "Android: check USB phone", "type": "process", "command": "powershell.exe", "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/check-android-phone.ps1"], "problemMatcher": [], "presentation": {"reveal": "silent", "panel": "dedicated"}},
+    {"label": "Flutter: list connected devices", "type": "process", "command": "powershell.exe", "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/flutter.ps1", "devices"], "problemMatcher": []},
+    {"label": "Flutter: verify", "type": "process", "command": "powershell.exe", "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/flutter.ps1", "test"], "group": "test", "problemMatcher": []},
+    {"label": "Flutter: build Android debug APK", "type": "process", "command": "powershell.exe", "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/flutter.ps1", "build", "apk", "--debug"], "group": "build", "problemMatcher": []},
+    {"label": "Flutter: analyze", "type": "process", "command": "powershell.exe", "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/flutter.ps1", "analyze"], "problemMatcher": []}
+  ]
+}

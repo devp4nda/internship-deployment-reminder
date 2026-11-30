@@ -1,0 +1,13 @@
+{
+  "editor.formatOnSave": true,
+  "dart.lineLength": 100,
+  "files.exclude": {
+    "**/.dart_tool": true,
+    "**/build": true
+  },
+  "search.exclude": {
+    "**/.dart_tool/**": true,
+    "**/build/**": true
+  },
+  "java.configuration.updateBuildConfiguration": "interactive"
+}
